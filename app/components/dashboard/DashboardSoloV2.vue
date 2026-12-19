@@ -522,7 +522,7 @@ const recentTasks = computed(() => taskStore.tasks.slice(0, 5))
   .ti-line { display: flex; flex-direction: column; align-items: center; flex-shrink: 0; width: 20px; }
   .ti-dot {
     width: 12px; height: 12px; border-radius: var(--r-full);
-    background: var(--c-border); border: 2px solid var(--c-surface); flex-shrink: 0; z-index: 1;
+    background: var(--c-border); border: 2px solid var(--bg-surface); flex-shrink: 0; z-index: 1;
   }
   .ti-connector { flex: 1; width: 1px; background: var(--c-border); margin: 3px 0; min-height: 20px; }
   .ti-content { flex: 1; min-width: 0; padding-bottom: var(--sp-1); }

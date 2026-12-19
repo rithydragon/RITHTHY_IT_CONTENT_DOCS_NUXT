@@ -594,7 +594,7 @@ function renderPieChart() {
           if (hovered && s.id !== hovered) return withAlpha(c, 0.35);
           return c;
         }),
-        borderColor: resolveColor("var(--c-surface)"),
+        borderColor: resolveColor("var(--bg-surface)"),
         borderWidth: 3,
         hoverOffset: 10,
       },
@@ -767,7 +767,7 @@ onBeforeUnmount(() => {
   }
 }
 .stat-card {
-  background: var(--c-surface);
+  background: var(--bg-surface);
   // border: 1px solid var(--c-border);
   border-radius: var(--r-md);
   padding: var(--sp-4) var(--sp-5);
@@ -840,7 +840,7 @@ onBeforeUnmount(() => {
 }
 
 .panel {
-  background: var(--c-surface);
+  background: var(--bg-surface);
   // border: 1px solid var(--c-border);
   border-radius: var(--r-md);
   padding: var(--sp-5);
@@ -979,7 +979,7 @@ onBeforeUnmount(() => {
 
 /* ---------- Insight strip ---------- */
 .summary-bar {
-  background: var(--c-surface);
+  background: var(--bg-surface);
   // border: 1px dashed var(--c-border);
   border-radius: var(--r-md);
   padding: var(--sp-4) var(--sp-5);
@@ -1100,7 +1100,7 @@ onBeforeUnmount(() => {
 .tx-table thead th {
   position: sticky;
   top: 0;
-  background: var(--c-surface);
+  background: var(--bg-surface);
   text-align: left;
   font-weight: 600;
   color: var(--c-muted);

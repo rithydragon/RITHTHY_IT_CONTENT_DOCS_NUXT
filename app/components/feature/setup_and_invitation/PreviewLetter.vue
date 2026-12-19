@@ -232,7 +232,7 @@ onMounted(() => {
 }
 
 .preview-device-frame {
-  background: var(--c-surface);
+  background: var(--bg-surface);
   border: 1px solid var(--c-border);
   overflow: hidden;
   box-shadow: 0 32px 64px rgba(0,0,0,0.4);
@@ -245,7 +245,7 @@ onMounted(() => {
 
 // ── Status bar chrome ─────────────────────────────────────────────────────
 .device-chrome {
-  background: var(--c-surface);
+  background: var(--bg-surface);
   padding: 0 20px;
 }
 
@@ -295,7 +295,7 @@ onMounted(() => {
   display: flex;
   align-items: center;
   justify-content: center;
-  background: var(--c-surface);
+  background: var(--bg-surface);
 
   &::after {
     content: '';

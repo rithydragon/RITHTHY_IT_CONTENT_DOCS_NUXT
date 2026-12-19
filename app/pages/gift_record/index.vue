@@ -276,7 +276,7 @@ const handlePriorityChange = (value) => {
   }
 }
 .gsr-card {
-  background: var(--c-surface) !important;
+  background: var(--bg-surface) !important;
   backdrop-filter: none !important;
   box-shadow: none !important;
   // border: 1px solid var(--c-border);
